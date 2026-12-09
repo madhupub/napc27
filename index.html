@@ -632,7 +632,57 @@
         margin-top: 20px;
     }
 }
+/* ============================================
+   SPONSORSHIP PAGE ONLY
+   Larger Platinum logos + smaller Silver logos
+   Homepage sponsor intro remains unchanged
+============================================ */
 
+/* Platinum sponsor cards */
+#page-sponsors .platinum-section .sponsor-logo-card {
+    min-height: 180px;
+    padding: 20px;
+}
+
+#page-sponsors .platinum-section .sponsor-logo-card img {
+    max-width: 320px;
+    max-height: 150px;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Silver sponsor cards */
+#page-sponsors .silver-section .sponsor-logo-card {
+    min-height: 100px;
+    padding: 10px;
+}
+
+#page-sponsors .silver-section .sponsor-logo-card img {
+    max-width: 150px;
+    max-height: 65px;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+/* Responsive adjustments for the Sponsorship page */
+@media (max-width: 600px) {
+    #page-sponsors .platinum-section .sponsor-logo-card {
+        min-height: 140px;
+        padding: 14px;
+    }
+
+    #page-sponsors .platinum-section .sponsor-logo-card img {
+        max-width: 260px;
+        max-height: 120px;
+    }
+
+    #page-sponsors .silver-section .sponsor-logo-card img {
+        max-width: 125px;
+        max-height: 55px;
+    }
+}
 
 		
 
