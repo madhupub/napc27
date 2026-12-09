@@ -632,58 +632,88 @@
         margin-top: 20px;
     }
 }
-/* ============================================
-   SPONSORSHIP PAGE ONLY
-   Larger Platinum logos + smaller Silver logos
-   Homepage sponsor intro remains unchanged
-============================================ */
+/* ==========================================
+   SPONSOR PAGE - SPONSOR LOGO LAYOUT
+   Homepage remains unchanged
+========================================== */
 
-/* Platinum sponsor cards */
+/* Platinum sponsors: larger, centered logos */
+#page-sponsors .platinum-section {
+    text-align: center;
+}
+
+#page-sponsors .platinum-section > div:not(.sponsor-heading) {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
 #page-sponsors .platinum-section .sponsor-logo-card {
-    min-height: 180px;
-    padding: 20px;
+    width: 170px;
+    min-width: 170px;
+    min-height: 150px;
+    margin-bottom: 10px;
+    padding: 15px;
+    box-sizing: border-box;
 }
 
 #page-sponsors .platinum-section .sponsor-logo-card img {
-    max-width: 320px;
-    max-height: 150px;
     width: 100%;
+    max-width: 145px;
+    max-height: 115px;
     height: auto;
     object-fit: contain;
 }
 
-/* Silver sponsor cards */
+/* Silver sponsors: compact cards, centered */
+#page-sponsors .silver-section .silver-sponsor-grid {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
 #page-sponsors .silver-section .sponsor-logo-card {
-    min-height: 100px;
-    padding: 10px;
+    flex: 0 1 240px;
+    width: 240px;
+    min-width: 0;
+    min-height: 115px;
+    margin-bottom: 0;
+    padding: 12px;
+    box-sizing: border-box;
 }
 
 #page-sponsors .silver-section .sponsor-logo-card img {
-    max-width: 150px;
-    max-height: 65px;
     width: 100%;
+    max-width: 200px;
+    max-height: 80px;
     height: auto;
     object-fit: contain;
 }
 
-/* Responsive adjustments for the Sponsorship page */
+/* Mobile layout */
 @media (max-width: 600px) {
     #page-sponsors .platinum-section .sponsor-logo-card {
-        min-height: 140px;
-        padding: 14px;
+        width: 145px;
+        min-width: 145px;
+        min-height: 125px;
     }
 
     #page-sponsors .platinum-section .sponsor-logo-card img {
-        max-width: 260px;
-        max-height: 120px;
+        max-height: 95px;
+    }
+
+    #page-sponsors .silver-section .sponsor-logo-card {
+        flex-basis: 180px;
+        width: 180px;
     }
 
     #page-sponsors .silver-section .sponsor-logo-card img {
-        max-width: 125px;
-        max-height: 55px;
+        max-height: 65px;
     }
 }
-
 		
 
 
