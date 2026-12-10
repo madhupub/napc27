@@ -632,88 +632,7 @@
         margin-top: 20px;
     }
 }
-/* ==========================================
-   SPONSOR PAGE - SPONSOR LOGO LAYOUT
-   Homepage remains unchanged
-========================================== */
 
-/* Platinum sponsors: larger, centered logos */
-#page-sponsors .platinum-section {
-    text-align: center;
-}
-
-#page-sponsors .platinum-section > div:not(.sponsor-heading) {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 18px;
-}
-
-#page-sponsors .platinum-section .sponsor-logo-card {
-    width: 170px;
-    min-width: 170px;
-    min-height: 150px;
-    margin-bottom: 10px;
-    padding: 15px;
-    box-sizing: border-box;
-}
-
-#page-sponsors .platinum-section .sponsor-logo-card img {
-    width: 100%;
-    max-width: 145px;
-    max-height: 115px;
-    height: auto;
-    object-fit: contain;
-}
-
-/* Silver sponsors: compact cards, centered */
-#page-sponsors .silver-section .silver-sponsor-grid {
-    display: flex;
-    justify-content: center;
-    align-items: stretch;
-    flex-wrap: wrap;
-    gap: 14px;
-}
-
-#page-sponsors .silver-section .sponsor-logo-card {
-    flex: 0 1 240px;
-    width: 240px;
-    min-width: 0;
-    min-height: 115px;
-    margin-bottom: 0;
-    padding: 12px;
-    box-sizing: border-box;
-}
-
-#page-sponsors .silver-section .sponsor-logo-card img {
-    width: 100%;
-    max-width: 200px;
-    max-height: 80px;
-    height: auto;
-    object-fit: contain;
-}
-
-/* Mobile layout */
-@media (max-width: 600px) {
-    #page-sponsors .platinum-section .sponsor-logo-card {
-        width: 145px;
-        min-width: 145px;
-        min-height: 125px;
-    }
-
-    #page-sponsors .platinum-section .sponsor-logo-card img {
-        max-height: 95px;
-    }
-
-    #page-sponsors .silver-section .sponsor-logo-card {
-        flex-basis: 180px;
-        width: 180px;
-    }
-
-    #page-sponsors .silver-section .sponsor-logo-card img {
-        max-height: 65px;
-    }
-}
 		
 
 
@@ -1259,7 +1178,7 @@
 <div class="ticker-bar">
     <span class="ticker-track">
         📢 &nbsp; <strong>IMPORTANT ANNOUNCEMENT:</strong>
-        The full paper review process is currently in progress. Acceptance notifications will be announced by 10 December 2026. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        The full paper review process has been completed. Acceptance notifications have been sent. Please check the CMT portal for your paper status. &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
     </span>
 </div>	
 
@@ -1324,19 +1243,24 @@
         <div class="latest-news-track">
 
             <!-- Registration Open -->
-            <div class="latest-news-item registration-news">
-                <div class="news-title-row">
-                    <strong>Conference Registration</strong>
-                    <span class="news-badge news-open">OPEN</span>
-                </div>
-                <p>
-                    Registration for NAPC 2027 is open!
-                    Complete your registration to participate in the conference.
-                </p>
-                <a href="#" onclick="showPage('registration'); return false;">
-                    Register Now <i class="fas fa-arrow-right"></i>
-                </a>
-            </div>
+			<div class="latest-news-item registration-news">
+			    <div class="news-title-row">
+			        <strong>Conference Registration</strong>
+			        <span class="news-badge news-open">OPEN</span>
+			    </div>
+			    <p>
+			        Registration for NAPC 2027 is open!
+			        Complete your registration to participate in the conference.
+			    </p>
+			
+			    <p style="color: red; font-weight: bold;">
+			        Registration Deadline: 25th December 2026
+			    </p>
+			
+			    <a href="#" onclick="showPage('registration'); return false;">
+			        Register Now <i class="fas fa-arrow-right"></i>
+			    </a>
+			</div>
 
             <!-- Full Paper Review -->
             <div class="latest-news-item">
@@ -2834,6 +2758,91 @@ PAGE: IMPORTANT DATES
  			   Note: No dinner will be provided on 6th January. Food charges for accompanying persons must be paid separately.
 			</strong></p>
         </div>
+		
+<!-- Additional Registration & Meal Charges -->
+<div class="card" style="margin-top: 24px;">
+    <div class="card-title">Additional Registration &amp; Meal Charges</div>
+
+    <div style="overflow-x:auto;">
+        <table class="fee-table">
+            <thead>
+                <tr>
+                    <th style="text-align:left;">Category / Item</th>
+                    <th>Fee (₹)</th>
+                    <th>GST</th>
+                    <th>Details / Inclusions</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>
+                        <span class="fee-badge" style="background:#dbeafe;color:#1d4ed8;">Student</span>
+                        Student / Research Scholar
+                        <br>
+                        <small>Accompanying Person / Attendee</small>
+                    </td>
+                    <td>2,500/-</td>
+                    <td>18% Extra</td>
+                    <td>
+                        Access to all technical sessions, conference kit
+                        and refreshments.
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Banquet Dinner</td>
+                    <td>2,000/-</td>
+                    <td>18% Extra</td>
+                    <td>Banquet dinner only.</td>
+                </tr>
+
+                <tr>
+                    <td>Working Lunch &amp; Dinner</td>
+                    <td>1,200/-</td>
+                    <td>18% Extra</td>
+                    <td>
+                        Lunch on all 3 conference days and dinner
+                        on the 2nd day only.
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <span class="fee-badge" style="background:#dcfce7;color:#166534;">Faculty</span>
+                        Faculty / Govt. R&amp;D Lab
+                    </td>
+                    <td>6,000/-</td>
+                    <td>18% Extra</td>
+                    <td>
+                        Access to all technical sessions, working lunches,
+                        dinner, conference kit, refreshments and banquet dinner.
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <span class="fee-badge" style="background:#fef9c3;color:#854d0e;">Industry</span>
+                        Industry / Corporate
+                    </td>
+                    <td>7,500/-</td>
+                    <td>18% Extra</td>
+                    <td>
+                        Access to all technical sessions, working lunches,
+                        dinner, conference kit, refreshments and banquet dinner.
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <p style="font-size:0.85rem;color:var(--muted);margin-top:14px;line-height:1.75;">
+        <strong style="color:#dc2626;">Note:</strong>
+        All fees listed above are exclusive of 18% GST, as applicable.
+        The Faculty/Govt. R&amp;D Lab and Industry/Corporate registration
+        fees include conference participation, meals and banquet dinner.
+    </p>
+</div>
+
 
 		    <!-- ==========================================================
          PAYMENT BUTTON
