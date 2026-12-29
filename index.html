@@ -1425,6 +1425,12 @@
                     <img src="Program_schedule_image.png" alt="NAPC 2027 three-day program schedule, 4 to 6 January 2027" style="display:block;width:100%;height:auto;">
                 </a>
                 <p style="font-size:0.8rem;color:var(--muted);text-align:center;margin:8px 0 0;">Click the schedule to view it full size</p>
+				<p style="font-size:1rem;font-weight:700;color:var(--navy);text-align:center;background:var(--blue-lt);border:2px solid var(--gold);border-radius:8px;padding:12px;margin:10px 0 4px;">
+				    <i class="fas fa-calendar-alt" style="color:var(--gold);margin-right:6px;"></i>
+				    To view the full detailed schedule, go to the
+				    <a href="#" style="color:#b91c1c;font-weight:800;text-decoration:underline;"
+				       onclick="showPage('program'); setTimeout(function(){ document.querySelector('#page-program .prog-day').scrollIntoView({behavior:'smooth', block:'center'}); }, 600); return false;">Schedule section on the Program page</a>.
+				</p>
             </div>
 
             <!-- Quick about blurb -->
