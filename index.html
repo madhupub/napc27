@@ -1273,52 +1273,83 @@
 
     <!-- HERO -->
     
-		<div class="hero-cta">
 		
-		    <!-- Download Templates Dropdown -->
-		    <div class="template-dropdown">
-		        <button class="btn-primary"
-		                type="button"
-		                onclick="toggleTemplateMenu(event)">
-		            <i class="fas fa-download"></i>
-		            Download Templates
-		            <i class="fas fa-chevron-down" style="margin-left:6px;"></i>
-		        </button>
-		
-		        <div class="template-menu" id="templateMenu">
-		
-		            <!-- Presentation Template -->
-		            <a href="NAPC_PPT_Template_2027.pptx" download>
-		                <i class="fas fa-file-powerpoint ppt-icon"></i>
-		                <span>
-		                    <strong>Presentation Template</strong>
-		                    <small>PowerPoint (.pptx)</small>
-		                </span>
-		                <i class="fas fa-download download-icon"></i>
-		            </a>
-		
-		            <!-- Poster Template -->
-		            <a href="NAPC_2027_A0_Poster_Template.pptx" download>
-		                <i class="fas fa-file-powerpoint poster-icon"></i>
-		                <span>
-		                    <strong>Poster Template</strong>
-		                    <small>A0 size · PowerPoint (.pptx)</small>
-		                </span>
-		                <i class="fas fa-download download-icon"></i>
-		            </a>
-		
-		        </div>
-		    </div>
-		
-		    <!-- Registration Button -->
-		    <button class="btn-outline"
-		            onclick="showPage('registration')">
-		        <i class="fas fa-user-plus"></i>
-		        Register
-		    </button>
-		
-		</div>
+<!-- HERO -->
+<div class="hero-section">
+    <h1 class="hero-conf-name" style="font-size:clamp(1.8rem,4.5vw,3.2rem);margin-bottom:4px;">
+        6th National Aerospace Propulsion Conference
+    </h1>
 
+    <div class="hero-edition" style="margin-bottom:12px;">
+        NAPC 2027
+    </div>
+
+    <p class="hero-sub-theme">
+        Advancements in Propulsion Systems for Next-Gen Aerospace Vehicles
+    </p>
+
+    <div class="hero-meta">
+        <div class="hero-pill">
+            <i class="fas fa-calendar-alt"></i>
+            <span>4 – 6 January 2027</span>
+        </div>
+
+        <div class="hero-pill">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>Convention Centre, IIT Hyderabad</span>
+        </div>
+
+        <div class="hero-pill">
+            <i class="fas fa-city"></i>
+            <span>Kandi, Sangareddy, Telangana</span>
+        </div>
+    </div>
+
+    <div class="hero-cta">
+
+        <!-- Download Templates Dropdown -->
+        <div style="position:relative;display:inline-block;">
+            <button class="btn-primary" type="button"
+                    onclick="event.stopPropagation(); document.getElementById('heroTemplateMenu').classList.toggle('show');">
+                <i class="fas fa-download"></i>
+                Download Templates
+                <i class="fas fa-chevron-down" style="margin-left:6px;"></i>
+            </button>
+
+            <div id="heroTemplateMenu"
+                 style="display:none;position:absolute;top:calc(100% + 8px);left:50%;transform:translateX(-50%);min-width:260px;background:#fff;border-radius:10px;padding:6px;box-shadow:0 8px 24px rgba(0,0,0,0.18);z-index:1000;text-align:left;">
+
+                <a href="NAPC_PPT_Template_2027.pptx" download
+                   style="display:flex;align-items:center;gap:10px;padding:12px;text-decoration:none;color:var(--navy);border-radius:6px;">
+                    <i class="fas fa-file-powerpoint" style="color:#ea580c;font-size:1.3rem;"></i>
+                    <span>
+                        <strong>Presentation Template</strong><br>
+                        <small>PowerPoint (.pptx)</small>
+                    </span>
+                    <i class="fas fa-download" style="margin-left:auto;"></i>
+                </a>
+
+                <a href="NAPC_2027_A0_Poster_Template.pptx" download
+                   style="display:flex;align-items:center;gap:10px;padding:12px;text-decoration:none;color:var(--navy);border-radius:6px;">
+                    <i class="fas fa-file-powerpoint" style="color:#dc2626;font-size:1.3rem;"></i>
+                    <span>
+                        <strong>Poster Template</strong><br>
+                        <small>A0 size · PowerPoint (.pptx)</small>
+                    </span>
+                    <i class="fas fa-download" style="margin-left:auto;"></i>
+                </a>
+
+            </div>
+        </div>
+
+        <!-- Original Register Button -->
+        <button class="btn-outline" onclick="showPage('registration')">
+            <i class="fas fa-user-plus"></i>
+            Register
+        </button>
+
+    </div>
+</div>
 
     <!-- ORGANISED BY row -->
     <div style="background:#fff;border-bottom:1px solid var(--border);padding:12px 24px;text-align:center;">
